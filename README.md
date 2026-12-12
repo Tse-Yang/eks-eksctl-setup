@@ -42,7 +42,7 @@ aws configure list
 
 ### 3. Create the cluster
 
-We run `eksctl create cluster` and override the defaults we care about:
+We run `eksctl create cluster` and override the defaults:
 
 ```sh
 eksctl create cluster \
